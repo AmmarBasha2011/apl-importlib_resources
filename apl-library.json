@@ -1,0 +1,20 @@
+{
+  "name": "importlib_resources",
+  "package": "importlib_resources",
+  "version": "1.0.0",
+  "title": "مكتبة importlib_resources للغة APL",
+  "description": "مكتبة importlib_resources للغة APL. كلمات عربية للغة APL تلف حزمة importlib_resources.",
+  "entry": "importlib_resources_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "importlib_resources"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "importlib_resources"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-importlib_resources"
+}
