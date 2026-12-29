@@ -1,3 +1,5 @@
+Last updated: 2026-12-10
+
 # مكتبة importlib_resources للغة APL
 
 مكتبة importlib_resources للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `importlib_resources`.
